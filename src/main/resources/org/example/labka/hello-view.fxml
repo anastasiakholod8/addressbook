@@ -10,21 +10,21 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox alignment="TOP_CENTER" prefHeight="600.0" prefWidth="600.0" stylesheets="@my.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.labka.HelloController">
+<VBox alignment="TOP_CENTER" prefHeight="600.0" prefWidth="601.0" stylesheets="@my.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.labka.HelloController">
    <children>
       <HBox maxHeight="100.0" prefHeight="100.0" prefWidth="600.0">
          <children>
-            <Button fx:id="btnAdd" mnemonicParsing="false" onAction="#showDialog" prefHeight="40.0" prefWidth="140.0" text="Добавити">
+            <Button fx:id="btnAdd" mnemonicParsing="false" onAction="#openWindow" prefHeight="40.0" prefWidth="140.0" text="Добавити">
                <HBox.margin>
                   <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
                </HBox.margin>
             </Button>
-            <Button fx:id="btnEdit" mnemonicParsing="false" onAction="#show" prefHeight="40.0" prefWidth="140.0" text="Редагувати">
+            <Button fx:id="btnEdit" mnemonicParsing="false" onAction="#openWindow" prefHeight="40.0" prefWidth="140.0" text="Редагувати">
                <HBox.margin>
                   <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
                </HBox.margin>
             </Button>
-            <Button fx:id="btnDelete" mnemonicParsing="false" onAction="#new_Alert" prefHeight="40.0" prefWidth="140.0" text="Видалити">
+            <Button fx:id="btnDelete" mnemonicParsing="false" onAction="#openWindow" prefHeight="40.0" prefWidth="140.0" text="Видалити">
                <HBox.margin>
                   <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
                </HBox.margin>
@@ -62,8 +62,10 @@
       </AnchorPane>
       <AnchorPane prefHeight="100.0" prefWidth="600.0">
          <children>
-            <Label fx:id="label" layoutX="41.0" layoutY="58.0" text="Кількіcть записів:" AnchorPane.bottomAnchor="24.400000000000006" AnchorPane.leftAnchor="41.0" />
-            <Button fx:id="btnOth" layoutX="238.0" layoutY="30.0" mnemonicParsing="false" text=" Інше" />
+            <Label fx:id="label" layoutX="14.0" layoutY="78.0" text="Кількіcть записів:" AnchorPane.bottomAnchor="6.0" AnchorPane.leftAnchor="14.0" />
+            <Button fx:id="btnOth" layoutX="14.0" layoutY="30.0" mnemonicParsing="false" prefWidth="94.0" text=" Інше" />
+            <Button fx:id="otherlabs" layoutX="231.0" layoutY="34.0" mnemonicParsing="false" onAction="#openOtherLabs" prefWidth="95.0" text="Інші пр." />
+            <Button fx:id="butlab6" layoutX="428.0" layoutY="34.0" mnemonicParsing="false" onAction="#openMenu" text=" lab6" />
          </children>
       </AnchorPane>
    </children>

@@ -15,6 +15,9 @@ public class HelloApplication extends Application {
         FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("hello-view.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 600, 600);
 
+        HelloController mainController = fxmlLoader.getController();
+        mainController.setNewStage(stage);
+
 
         scene.getStylesheets().add("org/example/labka/my.css");
         stage.setScene(scene);
@@ -25,6 +28,7 @@ public class HelloApplication extends Application {
         stage.setScene(scene);
         stage.show();
     }
+
 
     public static void main(String[] args) {
         launch();
